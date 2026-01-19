@@ -56,7 +56,7 @@ tmux set-window-option -g window-status-format "$(generate_inactive_window_strin
 tmux set-window-option -g window-status-current-format "$(generate_active_window_string)"
 
 ### Right side
-tmux set-option -g status-right ""
+# tmux set-option -g status-right ""
 
 # Check if plugins array is empty before proceeding
 if [ "$theme_disable_plugins" -ne 1 ]; then
